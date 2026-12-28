@@ -1,0 +1,17 @@
+{
+ "name": "pcd4_second",
+ "group": "P4_LIDAR",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, Car 3D AP above 1 %",
+ "metric": "Car 3D AP R40 at IoU 0.7, moderate (%)",
+ "value": 85.29,
+ "chance": 1.0,
+ "first10_loss": 1.23681,
+ "last10_loss": 0.35368,
+ "gpu_h": 0.699,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 16:07",
+ "notes": "SECOND (Yan et al. 2018); OpenPCDet second.yaml, 20 epochs, batch 8, no road planes; easy / moderate / hard 94.4516 / 85.2902 / 82.1298; seed 777"
+}
